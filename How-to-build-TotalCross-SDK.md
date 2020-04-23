@@ -1,5 +1,3 @@
-# How to build TotalCross SDK
-
 After cloning the project (`git clone https://github.com/TotalCross/totalcross.git TotalCross`) you will have:
 
 ```bash
