@@ -1,5 +1,3 @@
-# Welcome to the TotalCross wiki!
-
 Here we will try to index as many documents as possible to feed our ecosystem! **#devFirst**
 
 ## Build tips
