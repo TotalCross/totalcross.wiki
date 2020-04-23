@@ -1,4 +1,3 @@
-## [Welcome](https://github.com/TotalCross/totalcross/wiki)
-***
+### [Welcome](https://github.com/TotalCross/totalcross/wiki)
 ### Build
 [How to build TotalCross SDK](https://github.com/TotalCross/totalcross/wiki/How-to-build-TotalCross-SDK)
