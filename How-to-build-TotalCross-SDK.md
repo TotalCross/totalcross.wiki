@@ -14,7 +14,7 @@ $ cd TotalCrossSDK
 
 The next step you need to call _Gradle_:
 ```bash
-~/TotalCross$ ./gradlew dist
+~/TotalCrossSDK$ ./gradlew dist
 ```
 
 If you don't have any package errors, your folder will be something like this:
@@ -44,5 +44,5 @@ TotalCross
 ```
 Look to the `dist` folder, if you have the same files you just need to copy `dist` to your valid SDK folder
 ```bash
-$ cp -r dist $PATH_TO_VALID_SDK/
+~/TotalCrossSDK$ cp -r dist $PATH_TO_VALID_SDK/
 ```
