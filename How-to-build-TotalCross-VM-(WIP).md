@@ -1,4 +1,10 @@
-Learn the steps to generate your custom VM. After cloning the project (`git clone https://github.com/TotalCross/totalcross.git TotalCross`) you will have:
+Learn the steps to generate your custom VM. Our build process needs Docker, please [install it](https://docs.docker.com/get-docker/) and check your installation:
+
+```bash
+$ docker --version
+```
+
+After cloning the project (`git clone https://github.com/TotalCross/totalcross.git TotalCross`) you will have:
 
 ```bash
 TotalCross/
