@@ -1,4 +1,4 @@
-Learn the steps to generate your custom VM. Our build process needs Docker, please [install it](https://docs.docker.com/get-docker/) and check your installation:
+Learn the steps to generate your custom VM. Our build process **needs Docker**, please [install it](https://docs.docker.com/get-docker/) and check your installation:
 
 ```bash
 $ docker --version
