@@ -121,17 +121,6 @@ totalcross/totalcross/cross-compile     latest              cd8fb68f0fc6        
 ~TotalCrossVM/builders/gcc-linux-arm/docker-builder-image$ cd ..
 ```
 
-
-TotalCross Linux ARM VM needs SDL2 statically linked, please:
-```bash
-~TotalCrossVM/builders/gcc-linux-arm$ cd sdl
-~TotalCrossVM/builders/gcc-linux-arm/sdl$ ./build.sh
-```
-If you have no errors:
-```bash
-~TotalCrossVM/builders/gcc-linux-arm/sdl$ cd ..
-```
-
 Next, let's build `libtcvm.so`:
 ```bash
 ~TotalCrossVM/builders/gcc-linux-arm$ cd tcvm
@@ -149,7 +138,6 @@ TotalCross
      │    ├─ gcc-linux-arm/
      │    │    ├─ docker-builder-image
      │    │    ├─ launcher
-     │    │    ├─ sdl
      │    │    └─ tcvm
      │    │         ├─ bin/
      │    │         │    └─ libtcvm.so
