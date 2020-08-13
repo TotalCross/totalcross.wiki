@@ -44,7 +44,7 @@ The follow picture shows the project structure open on Xcode:
 To test the TotalCross iOS VM, one need to:
 
 - choose a TotalCross project to generate and copy `tcz` files;
-- plug on one of your machine USB ports an iOS Device, i.e., iPhone or iPad.
+- plug an iOS Device (iPhone or iPad) on one of your machine's USB ports.
 
 To do the first step, let's clone our [TCSample repo](https://github.com/TotalCross/tc-sample). Edit it's pom.xml to only generating the TotalCross Zip Files (tcz) by deleting `platforms` tag (lines ~ 59-63).
 ```xml
@@ -72,4 +72,4 @@ Plug your device and select it on the TotalCross active scheme (next to the play
 
 ![Select your device on the active scheme](https://i.imgur.com/P9T6ZCM.png)
 
-> :warning: **if you have not paid for an [Apple Development Certificate](https://developer.apple.com/)**: this [thread](https://stackoverflow.com/questions/4952820/test-ios-app-on-device-without-apple-developer-program-or-jailbreak) on stackoverflow has a little dicuss about how to test an application with no cost on XCode. 
+> :warning: **if you have not paid for an [Apple Development Certificate](https://developer.apple.com/)**: this [thread](https://stackoverflow.com/questions/4952820/test-ios-app-on-device-without-apple-developer-program-or-jailbreak) on stackoverflow has a little discuss about how to test an application with no cost on XCode. 
