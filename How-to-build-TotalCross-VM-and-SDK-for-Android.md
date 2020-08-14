@@ -2,7 +2,8 @@
 
 First things first, in order to compile a virtual machine for Android, one need to install the following requirements on your machine:
 
-- [Android NDK 17]() ;
+- [Android SDK 28](https://www.androidauthority.com/how-to-install-android-sdk-software-development-kit-21137/) ;
+- [Android NDK 17](https://developer.android.com/ndk/downloads/older_releases) ;
 - [CMake](https://cmake.org/) 3.5.1 or later installed (if you are building from the target platform);
 
 Once you have all requirements installed will be able to build a TotalCross Virtual Machine and test.
@@ -13,7 +14,7 @@ Basically, to start building TotalCross VM and SDK for Android for testing, one 
 
 ### ANDROID_HOME
 
-You must have the environment variable `ANDROID_HOME` pointed to the path that has the something like:
+You must have the environment variable `ANDROID_HOME` pointed to the path that has the Android SDK folder with the following structure.
 
 ```
 .
