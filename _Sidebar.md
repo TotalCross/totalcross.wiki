@@ -1,9 +1,10 @@
-# [Welcome](https://github.com/TotalCross/totalcross/wiki)
+## [Welcome](https://github.com/TotalCross/totalcross/wiki)
 
 ***
 
-# Build
-├─ VM
-│  ├─ iOS
-│  └─ Linux
-└─ SDK
+## Build
+### VM
+iOS
+Linux
+### SDK
+Gradle
