@@ -1,6 +1,6 @@
-# Compiling and Testing TotalCross Virtual Machine for Linux/Linux Arm
+# Compiling and Testing TotalCross Virtual Machine for Linux/Linux ARM
 
-First things first, in order to compile a virtual machine for Linux or Linux Arm, one need to install the following requirements on your machine:
+First things first, in order to compile a virtual machine for Linux or Linux ARM, one need to install the following requirements on your machine:
 
 - [Docker CE](https://docs.docker.com/get-docker/) ;
 - [CMake](https://cmake.org/) 3.5.1 or later installed (if you are building from the target platform);
