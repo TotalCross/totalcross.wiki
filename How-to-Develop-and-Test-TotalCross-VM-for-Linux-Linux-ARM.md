@@ -3,13 +3,13 @@
 First things first, in order to compile a virtual machine for Linux or Linux Arm, one need to install the following requirements on your machine:
 
 - [Docker CE](https://docs.docker.com/get-docker/) ;
-- [Cmake](https://cmake.org/) 3.5.1 or later installed (if you are building from the target platform);
+- [CMake](https://cmake.org/) 3.5.1 or later installed (if you are building from the target platform);
 
 Once you have all requirements installed will be able to build a TotalCross Virtual Machine and test.
 
 ## Building the VM
 
-Basically, to start building TotalCross VM for Linux and Linux Arm for testing, one just need two key elements: i) the `libtcvm.so` which represents our VM; and ii) the executable `Launcher` which loads the VM library and points the main tcz file of your application. 
+Basically, to start building TotalCross VM for Linux and Linux ARM for testing, one just need two key elements: i) the `libtcvm.so` which represents our VM; and ii) the executable `Launcher` which loads the VM library and points the main tcz file of your application. 
 
 ### Using docker to build
 
@@ -69,11 +69,9 @@ Run `mvn package` and the tcz files will take place at `target` folder.
 
 ```
 target
-    ├── Material_Icons.tcz
-    ├── TCBase.tcz
-    ├── TCFont.tcz
-    ├── TCSample.tcz
-    └── TCUI.tcz
+└── install
+    ├── linux
+    └── linux_arm
 ```
 The final folder on your target device will have the follow structure:
 ```
