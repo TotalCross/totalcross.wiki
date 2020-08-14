@@ -15,21 +15,7 @@ In order to be able to start a change on the iOS VM, we need to generate the Vis
 - go to the project folder: `cd TotalCrossVM/vc2008`;
 - generate TCVM project: `cmake ../ -G"Visual Studio 9 2008"`.
 
-Next is building the `TCVM.dll` for this you'll need VSCode and the CMake Tools extension. On the TotalCross project on your VSCode go to the Run tab and create your launch.json file
-![](https://imgur.com/npdLmQX.png)
-
-Choose `C++ (Windows)` on the menu
-![](https://imgur.com/8J0jV2P.png)
-
-Doing this will create a `launch.json`. On it you have to change the program to the path to your exe on the build folder and the args to what you want ie.:
-```json
-    "program": "${workspaceFolder}/build/TCSample.exe",
-    "args": ["/scr -1,-1,800,600"],
-```
-
-This would run your simulator for debug on 800x600, these parameters can be seen on our [Device Simulator Documentation](https://learn.totalcross.com/documentation/guides/device-simulator#screen-sizes-parameters).
-
-After this you just need to set the toolchain to a `x86` one like on the image below:
+Next is building the `TCVM.dll` for this you'll need VSCode and the CMake Tools extension. For this first you need to set the toolchain to a `x86` one like on the image below:
 ![](https://imgur.com/YY3VvLV.png)
 
 Then you set the target to `tcvm`:
@@ -67,10 +53,16 @@ win32
 ```
 On your TotalCrossVM\build folder, copy all the files with the exception of `TCVM.dll` from the TCSample's `target\install\win32` folder.
 
-<!--Open the TotalCross project at your Xcode Project Nagigator click on the files `TotalCross > AppDelegate.m`. At line ~ 39 replace `#define TCZNAME "TotalCross"` by the name of your TotalCross Application (in this case `TCSample`). So the resulting line will be `#define TCZNAME "TCSample"`.
+On the TotalCross project on your VSCode go to the Run tab and create your launch.json file
+![](https://imgur.com/npdLmQX.png)
 
-Plug your device and select it on the TotalCross active scheme (next to the play button). Next, click on the play button and your application will be running on your device.
+Choose `C++ (Windows)` on the menu
+![](https://imgur.com/8J0jV2P.png)
 
-![Select your device on the active scheme](https://i.imgur.com/P9T6ZCM.png)
+Doing this will create a `launch.json`. On it you have to change the program to the path to your exe on the build folder and the args to what you want ie.:
+```json
+    "program": "${workspaceFolder}/build/TCSample.exe",
+    "args": ["/scr -1,-1,800,600"],
+```
 
-> :warning: **if you have not paid for an [Apple Development Certificate](https://developer.apple.com/)**: this [thread](https://stackoverflow.com/questions/4952820/test-ios-app-on-device-without-apple-developer-program-or-jailbreak) on stackoverflow has a little discuss about how to test an application with no cost on XCode. -->
+This would run your simulator for debug on 800x600, these parameters can be seen on our [Device Simulator Documentation](https://learn.totalcross.com/documentation/guides/device-simulator#screen-sizes-parameters). Now your app is ready to debug!
