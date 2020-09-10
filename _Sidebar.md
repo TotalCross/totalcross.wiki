@@ -8,3 +8,5 @@
 
 2. [SDK](https://github.com/TotalCross/totalcross/wiki/How-to-build-TotalCross-SDK)
 
+**Behind your code**
+- [Native methods](https://github.com/TotalCross/totalcross/wiki/Native-methods)
