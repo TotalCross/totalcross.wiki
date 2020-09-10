@@ -1,3 +1,15 @@
+# Table of contents
+- [TotalCross & native methods](#)
+- [Syntax](#syntax)
+  - [Java level](#java-level)
+  - [C level](#c-level)
+      - [Arguments](#arguments)
+      - [Return](#return)
+- [Calling native methods](#)
+- [Writing your native methods](#)
+
+***
+
 # Syntax
 TotalCross has a certain syntax for native methods to be written
 
@@ -67,3 +79,6 @@ Therefore:
    ```
    are just object references;
 - The class name is formed by camel case, so `NotificationManager` becomes `NM`, `NativeDB` becomes `NDB`, etc.
+
+### Implementation
+
