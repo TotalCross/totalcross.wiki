@@ -11,6 +11,6 @@
 **Behind your code**
 - [Native methods](https://github.com/TotalCross/totalcross/wiki/Native-methods)
 
-**Team management
+**Team management**
 
 - [Project helpers](https://github.com/TotalCross/totalcross/wiki/Project-helpers)
