@@ -23,7 +23,7 @@ _Page dedicated to setting standards in creating Github projects_
 ```markdown
 #### Title
 
-_User story: as person, I hope to have ease creating cards :sweat_smile:_
+_User story: as person, I hope I can easily create cards :sweat_smile:_
 
 *****
 
