@@ -94,7 +94,7 @@ TC_API void tdsNDB_shared_cache_b(NMParams p) // totalcross/db/sqlite/NativeDB n
    UNLOCKDB
 }
 ```
-In this section we can see the access to the values in p. They are accessed as an array, if there was one more integer in return it could be obtained as follows:
+In this section we can see the access to the values in `p`. They are accessed as an array, if there was one more integer in return it could be obtained as follows:
 
 ```
 int oneMore = p->i32[1];
