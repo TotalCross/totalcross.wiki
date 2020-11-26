@@ -8,8 +8,6 @@
 - [Runtime](#runtime)
 - [Writing your native methods](#writing-your-native-methods)
 
-***
-
 # Syntax
 TotalCross has a certain syntax for native methods to be written
 
