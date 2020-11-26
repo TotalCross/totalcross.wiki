@@ -127,7 +127,7 @@ The code jumps to this label and finds the correct function using `newMethod->na
 You need:
 
 1. Create your Java interface;
-2. Create your native implementation in a .c or .cpp file;
+2. Create your native implementation in a .c or .cpp file and pay attention to include `tcvm.h`;
 3. Add your native file to the build list: `totalcross/TotalCrossVM/CMakeLists.txt`;
 4. Add your interfaces to the `TotalCrossVM/src/nm/NativeMethods.txt` file.
 
