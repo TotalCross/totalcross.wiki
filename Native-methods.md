@@ -128,7 +128,7 @@ You need:
 
 1. Create your Java interface;
 2. Create your native implementation in a .c or .cpp file;
-3. Add your native file to the build list: `CMakeLists.txt`;
+3. Add your native file to the build list: `totalcross/TotalCrossVM/CMakeLists.txt`;
 4. Add your interfaces to the `TotalCrossVM/src/nm/NativeMethods.txt` file.
 
 Then just generate the new files, both VM and Java SDK (API).
