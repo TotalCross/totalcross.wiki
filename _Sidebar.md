@@ -13,4 +13,5 @@
 
 **Team management**
 
-- [Project helpers](https://github.com/TotalCross/totalcross/wiki/Project-helpers) UNUSED
+- [Version release](https://github.com/TotalCross/totalcross/wiki/Version-release)
+- [Project helpers](https://github.com/TotalCross/totalcross/wiki/Project-helpers) **UNUSED**
