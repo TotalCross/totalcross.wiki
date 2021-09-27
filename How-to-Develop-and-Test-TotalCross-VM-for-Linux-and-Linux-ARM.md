@@ -49,6 +49,64 @@ build
 ```
 The Launcher
 
+### Using CMake to build it natively
+
+An alternative method for building the TotalCross VM for Linux and Linux ARM 
+is to build it natively using CMake. Take note, this method requires you to 
+build on the target platform, and have all the dependencies already installed on your machine:
+
+- [SDL2](https://www.libsdl.org/download-2.0.php);
+- Fontconfig 2.2 or greater;
+
+
+#### Installing deps(on Debian-based distros):
+`sudo apt-get install libsdl2-dev libfontconfig1-dev cmake`
+
+
+First, download the TotalCross git repository: Either download the ZIP or clone it with git:
+`git clone https://github.com/TotalCross/totalcross.git`
+
+Now, through a terminal inside the repository we just downloaded, 
+enter the TotalCrossVM folder and create a new folder for 
+the output of the build and enter in it:
+```
+cd TotalCrossVM
+mkdir build
+cd build 
+```
+
+Here, CMake will generate both files for building and compiling TotalCross VM,
+as well as the compiled binaries for the VM and launcher for your current 
+platform.
+
+Finally, let's point at our upper directory as the source folder for CMake and 
+just point to our current folder as the target directory for CMake to build:
+```
+cmake ../
+cmake --build .
+```
+
+The build process may take a while, specially if you are building it on low-end 
+hardware, and it will likely have some warnings, but as long as there are no ERRORS
+as output by the terminal, it should be fine
+
+Verify if the build was successful and if the compiled VM and launcher are working properly, 
+case not, check if all dependencies were satisfied by the build and if it still does not work 
+despite all dependencies being satisfied, please enter in contact with us
+
+But hopefully, with the build being successful the build folder should take the
+following structure, use the "ls" to check it
+```
+build
+├── CMakeCache.txt
+├── CMakeFiles
+├── Launcher
+├── third_party
+├── cmake_install.cmake
+├── libtcvm.so
+└── Makefile
+```
+
 ## Testing the VM
 
 To test the TotalCross Linux VM, one need to:
