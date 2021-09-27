@@ -60,8 +60,9 @@ build on the target platform, and have all the dependencies already installed on
 
 
 #### Installing deps(on Debian-based distros):
-`sudo apt-get install libsdl2-dev libfontconfig1-dev cmake`
-
+```
+sudo apt-get install libsdl2-dev libfontconfig1-dev cmake
+```
 
 First, download the TotalCross git repository: Either download the ZIP or clone it with git:
 `git clone https://github.com/TotalCross/totalcross.git`
