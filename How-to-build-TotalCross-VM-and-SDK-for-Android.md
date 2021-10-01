@@ -30,7 +30,7 @@ You must have the environment variable `ANDROID_HOME` pointed to the path that h
 ├── platform-tools  
 └── sources
 ````
-> It's very important that you have the `ndk-bundle/` folder. See more about [NDK](https://developer.android.com/studio/projects/install-ndk).
+
 
 ## Command-line
 You just need to run the following command line inside `TotalCrossVM/android/` folder:
