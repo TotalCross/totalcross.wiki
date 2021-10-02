@@ -30,6 +30,7 @@ You must have the environment variable `ANDROID_HOME` pointed to the path that h
 ├── platform-tools  
 └── sources
 ````
+> As of 2021 the `ndk-bundle/` folder is no longer necessary. See more about [NDK](https://developer.android.com/studio/projects/install-ndk).
 
 
 ## Command-line
