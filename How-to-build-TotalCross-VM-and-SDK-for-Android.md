@@ -11,7 +11,7 @@ Once you have all requirements installed will be able to build a TotalCross Virt
 
 ## Building step
 
-Basically, to start building TotalCross VM and SDK for Android for testing, one just need two key elements: i) the `dist/` folder which contains our _.apk_ (by downloading a binary release of TotalCross); and ii) the `etc/` folder which contains our certificates.
+Basically, to start building TotalCross VM and SDK for Android for testing, one just need two key elements: i) the `dist/` folder which contains our _.apk_ (by downloading a binary release of TotalCross); and ii) the `etc/` folder which contains our certificates. Alternatively, if you wish to build the _.apk_ by yourself, skip this step and continue to follow the instructions.
 
 ### ANDROID_HOME
 
@@ -38,6 +38,11 @@ You just need to run the following command line inside `TotalCrossVM/android/` f
 ```bash
 ./gradlew assembleDebug copyApk -x test
 ```
+Case you decided to not use a pre-built binary _.apk_ earlier, than do this instead
+```bash
+./gradlew assembleDebug -x test
+```
+
 The result should be something like:
 ```bash
 .
