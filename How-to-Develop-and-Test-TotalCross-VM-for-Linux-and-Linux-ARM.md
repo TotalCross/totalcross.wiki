@@ -59,9 +59,14 @@ build on the target platform, and have all the dependencies already installed on
 - Fontconfig 2.2 or greater;
 
 
-#### Installing deps(on Debian-based distros):
+#### Installing deps(on APT-based distros):
 ```
 sudo apt-get install libsdl2-dev libfontconfig1-dev cmake
+```
+
+#### Installing deps(on Pacman-based distros):
+```
+sudo pacman -S sdl2 fontconfig cmake
 ```
 
 First, download the TotalCross git repository: Either download the ZIP or clone it with git:
