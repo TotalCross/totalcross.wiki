@@ -70,7 +70,9 @@ sudo pacman -S sdl2 fontconfig cmake
 ```
 
 First, download the TotalCross git repository: Either download the ZIP or clone it with git:
-`git clone https://github.com/TotalCross/totalcross.git`
+```
+git clone https://github.com/TotalCross/totalcross.git
+```
 
 Now, through a terminal inside the repository we just downloaded, 
 enter the TotalCrossVM folder and create a new folder for 
